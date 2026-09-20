@@ -2,6 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/dennisorji/polymer-informatics-atlas?display_name=tag)](https://github.com/dennisorji/polymer-informatics-atlas/releases/tag/v1.0.0)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22744658.svg)](https://doi.org/10.5281/zenodo.22744658)
+[![ChemRxiv](https://img.shields.io/badge/ChemRxiv-10.26434%2Fchemrxiv.15008969%2Fv1-blue.svg)](https://doi.org/10.26434/chemrxiv.15008969/v1)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A chemistry-aware polymer informatics study integrating structure–property modelling, chemical-domain generalization, multitask learning, uncertainty quantification, and interpretable polymer design.
@@ -13,6 +14,16 @@ Current stable release: **v1.0.0**, published 14 September 2026.
 [View the v1.0.0 GitHub release](https://github.com/dennisorji/polymer-informatics-atlas/releases/tag/v1.0.0).
 
 Archived release DOI: [**10.5281/zenodo.22744658**](https://doi.org/10.5281/zenodo.22744658).
+
+ChemRxiv preprint DOI: [**10.26434/chemrxiv.15008969/v1**](https://doi.org/10.26434/chemrxiv.15008969/v1).
+
+## ChemRxiv preprint
+
+**Dennis Obinna Orji (2026). _Polymer Informatics Atlas: Property-Specific Representations, Chemistry-Aware Generalization, and Reliability-Aware Machine Learning Across Five Polymer Properties._ ChemRxiv, Version 1.**
+
+**DOI:** [10.26434/chemrxiv.15008969/v1](https://doi.org/10.26434/chemrxiv.15008969/v1)
+
+Published: **17 September 2026**
 
 ## Overview
 
@@ -185,6 +196,10 @@ Core Python packages include NumPy, pandas, SciPy, scikit-learn, RDKit, PyTorch,
 The Atlas identifies statistical structure–property relationships, predictive dependencies, generalization limits, and reliability patterns in the available dataset. It does **not** establish causal polymer-design laws. Repeat-unit SMILES do not encode every experimentally relevant variable, including molecular-weight distribution, processing history, crystallinity, morphology, or measurement conditions. Random-holdout performance should therefore not be interpreted as unrestricted extrapolation performance.
 
 ## Citation
+
+ChemRxiv preprint:
+
+**Dennis Obinna Orji (2026). _Polymer Informatics Atlas: Property-Specific Representations, Chemistry-Aware Generalization, and Reliability-Aware Machine Learning Across Five Polymer Properties._ ChemRxiv, Version 1. DOI: [10.26434/chemrxiv.15008969/v1](https://doi.org/10.26434/chemrxiv.15008969/v1).**
 
 Archived software release:
 
