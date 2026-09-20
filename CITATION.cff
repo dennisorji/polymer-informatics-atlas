@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 title: Polymer Informatics Atlas
-message: If you use this repository, please cite the archived software release and the source dataset.
+message: If you use this repository, please cite the associated ChemRxiv preprint. The Zenodo DOI identifies the archived software release.
 type: software
 version: 1.0.0
 doi: 10.5281/zenodo.22744658
 authors:
   - family-names: Orji
     given-names: Dennis Obinna
+    orcid: https://orcid.org/0009-0009-1674-0883
 repository-code: https://github.com/dennisorji/polymer-informatics-atlas
 url: https://doi.org/10.5281/zenodo.22744658
 license: MIT
@@ -26,11 +27,12 @@ keywords:
   - molecular fingerprints
   - structure-property relationships
 preferred-citation:
-  type: software
-  title: Polymer Informatics Atlas
-  version: 1.0.0
-  doi: 10.5281/zenodo.22744658
-  date-released: 2026-09-14
+  type: article
+  title: "Polymer Informatics Atlas: Property-Specific Representations, Chemistry-Aware Generalization, and Reliability-Aware Machine Learning Across Five Polymer Properties"
   authors:
     - family-names: Orji
       given-names: Dennis Obinna
+      orcid: https://orcid.org/0009-0009-1674-0883
+  year: 2026
+  doi: 10.26434/chemrxiv.15008969/v1
+  url: https://doi.org/10.26434/chemrxiv.15008969/v1
