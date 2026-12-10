@@ -209,7 +209,9 @@ Machine-readable citation metadata are provided in [`CITATION.cff`](CITATION.cff
 
 ## Author
 
-**DENNIS OBINNA ORJI**
+**Dennis Obinna Orji** · [ORCID](https://orcid.org/0009-0009-1674-0883)
+
+Enugu State University of Science and Technology, Enugu, Nigeria.
 
 Research portfolio in industrial chemistry, polymer science, and materials informatics.
 

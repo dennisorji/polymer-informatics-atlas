@@ -8,6 +8,7 @@ authors:
   - family-names: Orji
     given-names: Dennis Obinna
     orcid: https://orcid.org/0009-0009-1674-0883
+    affiliation: "Enugu State University of Science and Technology"
 repository-code: https://github.com/dennisorji/polymer-informatics-atlas
 url: https://doi.org/10.5281/zenodo.22744658
 license: MIT
@@ -33,6 +34,8 @@ preferred-citation:
     - family-names: Orji
       given-names: Dennis Obinna
       orcid: https://orcid.org/0009-0009-1674-0883
+      affiliation: "Enugu State University of Science and Technology"
+  journal: ChemRxiv
   year: 2026
   doi: 10.26434/chemrxiv.15008969/v1
   url: https://doi.org/10.26434/chemrxiv.15008969/v1
